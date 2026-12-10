@@ -8,7 +8,9 @@ public class Main {
             new EkspresGonderi("KG000003", "Ahmet", "Elif", 2, true),
             new EkspresGonderi("KG000004", "Mert", "Zeynep", 4, false),
             new SogukZincirGonderi("KG000005", "Deniz", "Efe", 5, -10),
-            new SogukZincirGonderi("KG000006", "Burak", "Selin", 3, 5)
+            new SogukZincirGonderi("KG000006", "Burak", "Selin", 3, 5),
+            new UluslararasiGonderi("KG000007", "Ali", "Ece", 2, "Almanya", 50),
+            new UluslararasiGonderi("KG000008", "Can", "Elif", 4, "Fransa", 80)
         };
 
         double toplam = 0;
